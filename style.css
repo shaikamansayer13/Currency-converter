@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* Card */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  width: 340px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* Title */
+h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Inputs & selects */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+}
+
+/* Convert Button */
+#convert {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#convert:hover {
+  transform: scale(1.03);
+}
+
+/* Swap Button */
+.swap-btn {
+  margin: 10px 0;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.swap-btn:hover {
+  background: #d1d5db;
+}
+
+/* Result */
+.result {
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  input,
+  select,
+  button {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  #convert {
+    font-size: 15px;
+  }
+
+  .result {
+    font-size: 14px;
+  }
+}
